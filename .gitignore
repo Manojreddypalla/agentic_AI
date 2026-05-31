@@ -1,0 +1,214 @@
+# =========================================================
+# Agentic AI Project - .gitignore Template
+# Covers:
+# - Python / FastAPI
+# - Node.js / React / Next.js
+# - AI/ML experiments
+# - Vector DBs
+# - Local LLMs
+# - Docker
+# - IDEs
+# - Logs / caches / secrets
+# =========================================================
+
+# =========================================================
+# ENV / SECRETS
+# =========================================================
+.env
+.env.*
+*.env
+
+# API Keys / Secrets
+secrets/
+credentials/
+*.pem
+*.key
+*.crt
+
+# =========================================================
+# PYTHON
+# =========================================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checking
+.mypy_cache/
+.pyre/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# =========================================================
+# NODE.JS / FRONTEND
+# =========================================================
+node_modules/
+.npm/
+.pnpm-store/
+
+# Next.js / React
+.next/
+out/
+dist/
+
+# Vite
+.vite/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================================================
+# TYPESCRIPT
+# =========================================================
+*.tsbuildinfo
+
+# =========================================================
+# DATABASES
+# =========================================================
+*.db
+*.sqlite
+*.sqlite3
+
+# PostgreSQL dumps
+*.sql
+
+# =========================================================
+# VECTOR DATABASES / EMBEDDINGS
+# =========================================================
+qdrant_storage/
+chroma/
+faiss_index/
+vector_store/
+embeddings_cache/
+
+# =========================================================
+# AI / LLM / ML
+# =========================================================
+
+# Model weights
+models/
+checkpoints/
+weights/
+
+# HuggingFace cache
+.cache/huggingface/
+huggingface/
+
+# Ollama / local models
+ollama_models/
+
+# Tensorflow / PyTorch
+runs/
+wandb/
+mlruns/
+
+# Dataset cache
+datasets/
+data/cache/
+
+# =========================================================
+# AGENT OUTPUTS
+# =========================================================
+generated/
+outputs/
+artifacts/
+tmp/
+temp/
+
+# Chat histories / memory
+memory/
+conversations/
+agent_logs/
+
+# =========================================================
+# DOCKER
+# =========================================================
+.docker/
+docker-data/
+
+# =========================================================
+# OS FILES
+# =========================================================
+.DS_Store
+Thumbs.db
+
+# =========================================================
+# IDE / EDITOR
+# =========================================================
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Vim
+*.swp
+*.swo
+
+# =========================================================
+# LOGS
+# =========================================================
+logs/
+*.log
+
+# =========================================================
+# CACHE
+# =========================================================
+.cache/
+tmp/
+temp/
+
+# =========================================================
+# TERRAFORM / DEVOPS
+# =========================================================
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# =========================================================
+# KUBERNETES
+# =========================================================
+*.kubeconfig
+
+# =========================================================
+# TEST OUTPUTS
+# =========================================================
+coverage/
+playwright-report/
+test-results/
+
+# =========================================================
+# OPTIONAL:
+# Uncomment if you DON'T want sample datasets in git
+# =========================================================
+# data/
+
+# =========================================================
+# OPTIONAL:
+# Keep folder structure while ignoring contents
+# =========================================================
+# !outputs/.gitkeep
+# !memory/.gitkeep
+# !logs/.gitkeep
